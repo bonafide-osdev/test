@@ -40,9 +40,8 @@ void entry(void) {
 	// Ask for some memory
 	screen_base = virt_alloc(160*25);
 
-	// I hope we only get things from console
 	u32 code;
-	receive_ipc(NULL, &code, NULL, 0, screen_base, 160*25);
+	receive_ipc_from(get_console(), &code, NULL, 0, screen_base, 160*25);
 
 	if (code == 0) {
 		// Try to grab some RAM
