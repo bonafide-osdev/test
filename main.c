@@ -21,7 +21,7 @@ static void thread(int offset) {
 		position++;
 		if (position == 4) position = 0;
 
-		i_give_up();
+		yield();
 	}
 }
 
