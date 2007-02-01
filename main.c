@@ -1,4 +1,4 @@
-#include "os/os.h"
+#include "sys/os.h"
 #include "extra/diag.h"
 
 // (svn's has the threads test before this commented out: it prints on the
